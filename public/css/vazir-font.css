@@ -1,0 +1,76 @@
+/* Vazir Font - Persian Font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* Apply Vazir font to all elements */
+* {
+    font-family: 'Vazirmatn', 'Vazir', 'Tahoma', 'Arial', sans-serif !important;
+}
+
+body {
+    font-family: 'Vazirmatn', 'Vazir', 'Tahoma', 'Arial', sans-serif !important;
+}
+
+/* Specific font weights */
+.font-light {
+    font-weight: 300 !important;
+}
+
+.font-normal {
+    font-weight: 400 !important;
+}
+
+.font-medium {
+    font-weight: 500 !important;
+}
+
+.font-bold {
+    font-weight: 700 !important;
+}
+
+/* RTL Support */
+[dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Better Persian text rendering */
+body {
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Bootstrap RTL adjustments */
+.navbar-nav {
+    padding-right: 0;
+}
+
+.me-auto {
+    margin-left: auto !important;
+    margin-right: 0 !important;
+}
+
+.ms-auto {
+    margin-right: auto !important;
+    margin-left: 0 !important;
+}
+
+.me-1, .me-2, .me-3, .me-4, .me-5 {
+    margin-left: 0.25rem !important;
+    margin-right: 0 !important;
+}
+
+.ms-1, .ms-2, .ms-3, .ms-4, .ms-5 {
+    margin-right: 0.25rem !important;
+    margin-left: 0 !important;
+}
+
+.pe-1, .pe-2, .pe-3, .pe-4, .pe-5 {
+    padding-left: 0.25rem !important;
+    padding-right: 0 !important;
+}
+
+.ps-1, .ps-2, .ps-3, .ps-4, .ps-5 {
+    padding-right: 0.25rem !important;
+    padding-left: 0 !important;
+}
